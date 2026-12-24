@@ -1,0 +1,9 @@
+Metric,Value
+Total customer records,5000
+Missing values,0
+Exact duplicate rows,0
+Duplicate customer IDs,0
+Repeated name groups,877
+Duplicate emails,0
+Duplicate phone numbers,0
+Candidate pairs,13699
